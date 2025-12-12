@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Carolina Jamarco</title>
+    <style>
+        .nomeHeader {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 0;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: #cc34eb;
+            padding: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+        }
+
+        .linkHeader {
+            text-decoration: underline;
+            font-weight: 400;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+        }
+        .banner{
+            height: 60vh;
+            background-color: #c37ed0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            background-image: url(imagens/imagem\ banner\ editada.jpg);
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        .nomeBanner{
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            color: white;
+        }
+        .descricaoBanner{
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+            color: white;
+        }
+        .sobreMim{
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap:2rem;
+            align-items: center;
+            justify-content: center;
+        }
+        h1{
+            text-align: center;
+            color:#cc34eb;
+
+
+        }
+
+        .biografia{
+            text-align: center;
+        }
+
+
+        .fotoMinha{
+            height: 20rem;
+            width: 20rem;
+            object-fit: cover;
+            border-radius: 50%;
+            
+        }
+
+        .gostos{
+            padding: 3rem;
+
+        }
+
+        .botoes{
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+
+        }
+
+        .botaoGostos{
+            font-size: 1rem;
+            width: 5rem;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+         .hobbySection, .comidaSection{
+            background-color: #c37ed0;
+            width: 100%;
+            padding: 3rem;
+            display: flex ;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+        }
+        .textoImagem{
+            display: flex;
+            gap: 2rem;
+            justify-self: center;
+            align-items: center;
+        }
+        .imagemHobby, .imagemHobby{
+            height: 30rem;
+            width: 80rem;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        #hobbyBotao{
+            background-color: #cc34eb;
+            border: 2px solid black;
+        }
+        #comidaSection{
+            background-color: #cc34eb;
+            display:none;
+
+        }
+        #comidaBotao{
+            background-color: #c57ed3;
+            border: 2px solid black;
+        }
+        .habilidades{
+            padding: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .grupoBarrinha{
+            width: 100%;
+            display: flex;
+
+        }
+
+        .barrinha {
+            height: 1rem;
+            width: 100%;
+            border: 1px solid black;
+            border-radius: 0.5rem;
+        }
+        .habilidade{
+            font-weight: 600;
+        }
+
+        .Progresso{
+            height: 100%;
+            width: 80%;
+            border-radius: 0.5rem;
+            background-color: #cc34eb;
+        }
+
+        footer{
+            background-color: #cc34eb;
+        }
+        .textoFooter{
+            text-align: center;
+            padding: 3rem;
+
+        }
+
+        @media (max-width: 480px) {
+        .fotoMinha{
+            height: 15rem;
+            width: 15rem;
+            padding: 1rem;
+        }
+        .botoes{
+            flex-direction: column;
+        }
+        .imagemHobby,.imagemHobby{
+            height: 10rem;
+            width: 15rem;
+            
+        }
+        
+    }
+        @media (max-width: 770px) {
+            header {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            nav {
+                flex-direction: column;
+            }
+            .imagemHobby, .imagemHobby{
+            height: 10rem;
+            width: 20rem;
+            
+        }
+        }
+
+        @media (max-width: 1024px) {
+            .textoImagem{
+                flex-direction: column;
+        }
+        }
+
+        @media (max-width: 1200px) {}
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <p class="nomeHeader">Ana Carolina Jamarco</p>
+
+        <nav>
+            <a class="linkHeader" href="#sobremim">Sobre mim</a>
+            <a class="linkHeader" href="#gostos">Gostos</a>
+            <a class="linkHeader" href="habilidades">Habilidades</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <p class="nomeBanner">Olá, eu me chamo Ana Carolina.  </p>
+        <p class="descricaoBanner">Estudante de Análise e Desenvolvimento de Sistemas</p>
+    </section>
+    <main>
+        <section id="sobremim" class="sobreMim">
+            <h1>Sobre mim </h1>
+
+            <img src="imagens/uma foto minha.jpeg" alt="Uma foto minha" class="fotoMinha">
+
+            <p class="biografia">Sou Ana Carolina, tenho 30 anos, graduanda em Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia e inovação. Tenho formação e experiência na área de educação, o que me proporcionou habilidades de comunicação, organização e trabalho em equipe. Atualmente, estou em transição de carreira para a área de desenvolvimento de sistemas, com foco em aprender, criar soluções eficientes e contribuir para projetos que unam tecnologia e impacto positivo. </p>
+
+
+        </section>
+        <section class="gostos" id="gostos">
+            <div class="botoes">
+                <button class="botaoGostos" id="hobbyBotao" onclick="hobby()" > Hobby</button>
+                <button class="botaoGostos" id="comidaBotao" onclick="comida()">Comida</button>
+
+            </div>
+             
+        </section>
+        <section class="hobbySection" id="hobbySection">
+            <h2>Meu hobby favorito</h2>
+            <div class="textoImagem">
+                <p class="hobbyText">O CrossFit é uma das minhas maiores paixões. Gosto da combinação entre força, resistência e superação que esse esporte proporciona. Cada treino é um desafio diferente, que exige foco, disciplina e determinação — qualidades que também aplico nos meus estudos e na área de tecnologia. O CrossFit me ensina diariamente a sair da zona de conforto, a lidar com limites e a celebrar pequenas evoluções.</p>
+            <img src="imagens/imagem hobby.jpg" alt="imagem dos hobbys que tenho ballet e crossfit" class="imagemHobby">
+            </div>
+
+        </section>
+         </section>
+        <section class="comidaSection" id="comidaSection">
+            <h2>Minha comida favorita</h2>
+            <div class="textoImagem">
+                <p class="comidaText">Sou apaixonada pela culinária japonesa. Gosto da leveza, do equilíbrio e da apresentação cuidadosa dos pratos, que refletem tanto cultura quanto disciplina. Além do sabor único do sushi e sashimi, aprecio o fato de ser uma gastronomia que valoriza ingredientes frescos e combina simplicidade com elegância.</p>
+            <img src="imagens/comida favorita.webp" alt="imagem de comida favorita " class="imagemComida">
+            </div>
+
+        </section>
+        <section class="habilidades" id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="grupoBarrinha">
+                <p class="habilidade">HTML</p>
+                <div class="barrinha">
+                    <div class="Progresso">
+                    </div>
+                 </div>
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <p class="textoFooter"> Todos os direitos reservados.</p>
+    </footer>
+
+
+
+<script>
+    function nomeIdade(){
+    let nome = "Ana Carolina Jamarco"
+    let idade = 30
+
+    console.log(nome)
+    console.log(idade)
+    console.log("meu nome é " + nome)
+    console.log("minha idade é " + idade)
+
+    }
+
+    nomeIdade()
+
+    let hobbySection = document.getElementById("hobbySection")
+    let comidaSection = document.getElementById("comidaSection")
+
+    function comida(){
+
+        comidaSection.style.display = "flex"
+        hobbySection.style.display = "none"
+    }
+    function hobby(){
+
+        comidaSection.style.display = "none"
+        hobbySection.style.display = "flex"
+    }
+</script>
+</body>
+
+</html>
